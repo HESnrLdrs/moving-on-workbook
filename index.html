@@ -3,150 +3,1156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Senior Academic Transformations | Paul Thomas Coaching</title>
+    <title>Moving On: The Senior Academic's Career Transition Workbook</title>
     <style>
-        :root { --colour-primary: #4A6FA5; --colour-secondary: #E6B89C; --colour-accent: #166088; --colour-light: #F9F5EB; --colour-dark: #333333; }
-        body { font-family: 'Georgia', 'Times New Roman', serif; line-height: 1.7; color: var(--colour-dark); background-color: var(--colour-light); margin: 0; padding: 0; }
-        .container { width: 90%; max-width: 1140px; margin: 0 auto; padding: 2rem 0; }
-        header { background: linear-gradient(135deg, var(--colour-primary) 0%, var(--colour-accent) 100%); color: white; text-align: center; padding: 5rem 1rem; }
-        header h1 { margin: 0; font-size: 2.8rem; font-weight: normal; }
-        header p { font-size: 1.4rem; font-weight: lighter; margin-top: 0.5rem; }
-        section { margin: 4rem 0; }
-        h2 { color: var(--colour-accent); border-bottom: 2px solid var(--colour-secondary); padding-bottom: 0.5rem; margin-top: 3rem; }
-        h3 { color: var(--colour-primary); margin-top: 2.5rem; }
-        .tool-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0; }
-        .tool-card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: transform 0.3s ease, box-shadow 0.3s ease; border: 1px solid #eee; }
-        .tool-card:hover { transform: translateY(-7px); box-shadow: 0 10px 25px rgba(0,0,0,0.12); }
-        .card-content { padding: 1.8rem; }
-        .btn { display: inline-block; background-color: var(--colour-primary); color: white; padding: 0.9rem 1.8rem; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 1.2rem; transition: background-color 0.3s ease; border: none; cursor: pointer; font-size: 1rem; }
-        .btn:hover { background-color: var(--colour-accent); }
-        .contact-info { background-color: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); text-align: center; }
-        footer { background-color: var(--colour-dark); color: white; text-align: center; padding: 2.5rem 0; margin-top: 4rem; }
-        .intro-text { font-size: 1.1rem; line-height: 1.8; }
-        .workbook-feature { background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 2.5rem; border-radius: 12px; margin: 2rem 0; border-left: 5px solid var(--colour-primary); }
+        body {
+            font-family: 'Crimson Text', 'Georgia', serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            color: #1B365D;
+        }
+        
+        .workbook-container {
+            max-width: 210mm;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .cover {
+            background: linear-gradient(135deg, #1B365D 0%, #2A9D8F 50%, #F4A261 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cover h1 {
+            font-size: 3.5em;
+            margin: 0 0 20px 0;
+            font-weight: 300;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .cover .subtitle {
+            font-size: 1.4em;
+            font-style: italic;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .cover .tagline {
+            font-size: 1.1em;
+            margin-bottom: 40px;
+            opacity: 0.8;
+        }
+        
+        .cover .author {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-top: 40px;
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .butterfly-trail {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 4em;
+            opacity: 0.3;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .page {
+            padding: 40px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .page:last-child {
+            border-bottom: none;
+        }
+        
+        .tea-break {
+            background: linear-gradient(135deg, #F4E4BC, #E8D5B7);
+            padding: 25px;
+            margin: 40px 0;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #D4C5A9;
+            position: relative;
+        }
+        
+        .tea-break::before {
+            content: "☕";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #8B4513;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+        }
+        
+        .tea-break h4 {
+            color: #8B4513;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        .british-academic-reference {
+            background: linear-gradient(135deg, #e8f4fd 0%, #f0f8ff 100%);
+            border-left: 4px solid #1B365D;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+            font-style: italic;
+        }
+        
+        .british-academic-reference::before {
+            content: "🇬🇧";
+            margin-right: 10px;
+        }
+        
+        .british-humour {
+            background: linear-gradient(135deg, #FFF3E0, #FFCC80);
+            border: 2px solid #FF9800;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            font-style: italic;
+        }
+        
+        .british-humour::before {
+            content: "😊";
+            margin-right: 8px;
+            font-size: 1.2em;
+        }
+        
+        .university-library {
+            background: linear-gradient(135deg, #2C3E50, #34495E);
+            color: white;
+            padding: 30px;
+            margin: 25px 0;
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .university-library::before {
+            content: "📚📖📚";
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            opacity: 0.3;
+            font-size: 2em;
+        }
+        
+        .countryside-path {
+            background: linear-gradient(135deg, #7CB342, #8BC34A);
+            color: white;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 15px;
+            position: relative;
+        }
+        
+        .countryside-path::before {
+            content: "🌳🚶‍♀️🌿";
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            opacity: 0.7;
+            font-size: 1.5em;
+        }
+        
+        .module-header {
+            background: linear-gradient(135deg, #1B365D, #2A9D8F);
+            color: white;
+            padding: 40px;
+            margin: 0 -40px 30px -40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .module-number {
+            font-size: 1.3em;
+            opacity: 0.8;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .module-title {
+            font-size: 2.5em;
+            margin: 0;
+            font-weight: 300;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .module-subtitle {
+            font-size: 1.2em;
+            margin-top: 10px;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .thomson-quote {
+            background: linear-gradient(135deg, #6A4C93, #8A6FA8);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 25px 0;
+            font-style: italic;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(106,76,147,0.3);
+        }
+        
+        .thomson-quote::before {
+            content: '"';
+            font-size: 5em;
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            opacity: 0.3;
+            font-family: 'Georgia', serif;
+        }
+        
+        .exercise-box {
+            background: linear-gradient(135deg, #f0f8ff 0%, #e8f4fd 100%);
+            border: 3px solid #B3D9F7;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            position: relative;
+        }
+        
+        .exercise-box::before {
+            content: "📝 EXERCISE";
+            position: absolute;
+            top: -15px;
+            left: 25px;
+            background: #1B365D;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+        
+        .exercise-title {
+            color: #1B365D;
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            margin-top: 10px;
+        }
+        
+        .reflection-space {
+            background: white;
+            border: 2px solid #dee2e6;
+            min-height: 80px;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        .reflection-space::before {
+            content: "✍️";
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            opacity: 0.3;
+            font-size: 1.5em;
+        }
+        
+        .research-box {
+            background: linear-gradient(135deg, #e8f4fd 0%, #d4e9f7 100%);
+            border-left: 5px solid #2A9D8F;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 0 12px 12px 0;
+            box-shadow: 0 3px 10px rgba(42,157,143,0.2);
+        }
+        
+        .research-box h4 {
+            color: #1B365D;
+            margin-top: 0;
+            font-size: 1.3em;
+        }
+        
+        .tip-box {
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+            border: 2px solid #F4A261;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 25px 0;
+            box-shadow: 0 3px 10px rgba(244,162,97,0.2);
+        }
+        
+        .tip-box h4 {
+            color: #1B365D;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        h2 {
+            color: #1B365D;
+            font-size: 2em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #F4A261;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #2A9D8F;
+            font-size: 1.5em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        
+        .contents {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 35px;
+            margin: 25px 0;
+            border-radius: 15px;
+            border: 2px solid #dee2e6;
+        }
+        
+        .contents h3 {
+            color: #1B365D;
+            margin-bottom: 25px;
+            font-size: 1.5em;
+        }
+        
+        .contents ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .contents li {
+            padding: 12px 0;
+            border-bottom: 1px solid #dee2e6;
+            transition: background 0.3s ease;
+            border-radius: 5px;
+            margin: 5px 0;
+            padding-left: 10px;
+        }
+        
+        .contents li:hover {
+            background: rgba(244,162,97,0.1);
+        }
+        
+        .contents li:last-child {
+            border-bottom: none;
+        }
+        
+        .emoji {
+            font-size: 1.3em;
+            margin-right: 12px;
+        }
+        
+        .ikigai-diagram {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            margin: 50px auto;
+        }
+        
+        .ikigai-circle {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            opacity: 0.8;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+            color: white;
+            font-size: 0.9em;
+        }
+        
+        .ikigai-circle h4 {
+            color: white;
+            margin: 0 0 10px 0;
+            font-size: 1em;
+        }
+        
+        .ikigai-circle p {
+            margin: 0;
+            font-size: 0.8em;
+        }
+        
+        .circle-1 {
+            background: linear-gradient(135deg, #1B365D, #2A4B7C);
+            top: 0;
+            left: 0;
+        }
+        
+        .circle-2 {
+            background: linear-gradient(135deg, #2A9D8F, #26A69A);
+            top: 0;
+            right: 0;
+        }
+        
+        .circle-3 {
+            background: linear-gradient(135deg, #F4A261, #FFB74D);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .circle-4 {
+            background: linear-gradient(135deg, #6A4C93, #7B68EE);
+            bottom: 0;
+            right: 0;
+        }
+        
+        .ikigai-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #2C3E50, #34495E);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+            box-sizing: border-box;
+            color: white;
+            border: 3px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 10;
+        }
+        
+        .ikigai-center h4 {
+            color: white;
+            margin: 0 0 8px 0;
+            font-size: 0.9em;
+        }
+        
+        .ikigai-center p {
+            margin: 0;
+            font-size: 0.7em;
+            line-height: 1.2;
+        }
+        
+        .action-timeline {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border: 2px solid #dee2e6;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+        
+        .timeline-item {
+            display: flex;
+            align-items: flex-start;
+            margin: 20px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .timeline-number {
+            background: #1B365D;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .resource-card {
+            background: linear-gradient(135deg, #f0f8ff 0%, #e8f4fd 100%);
+            border: 2px solid #B3D9F7;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .resource-card h4 {
+            color: #1B365D;
+            margin-top: 0;
+        }
+        
+                    @media (max-width: 768px) {
+            .workbook-container {
+                margin: 10px;
+                border-radius: 0;
+            }
+            
+            .page {
+                padding: 20px;
+            }
+            
+            .cover {
+                padding: 40px 20px;
+            }
+            
+            .cover h1 {
+                font-size: 2.5em;
+            }
+            
+            .ikigai-diagram {
+                width: 300px;
+                height: 300px;
+            }
+            
+            .ikigai-circle {
+                width: 150px;
+                height: 150px;
+                font-size: 0.8em;
+                padding: 15px;
+            }
+            
+            .ikigai-center {
+                width: 90px;
+                height: 90px;
+                padding: 10px;
+            }
+        }
     </style>
 </head>
 <body>
+    <div class="workbook-container">
+        <!-- Cover -->
+        <div class="cover">
+            <div class="butterfly-trail">🦋</div>
+            <h1>Moving On</h1>
+            <p class="subtitle">The Senior Academic's Career Transition Workbook</p>
+            <p class="tagline">Your Guide to Navigating Career Transitions with Purpose and Confidence</p>
+            <p class="author">With Prof Thomson as Your Personal Guide</p>
+        </div>
 
-    <header>
-        <h1>Senior Academic Transformations</h1>
-        <p>Evidence-based assessment and coaching for leadership and career development</p>
-    </header>
+        <!-- Welcome Message -->
+        <div class="page">
+            <h2>A Rather Warm Welcome from Prof Thomson</h2>
+            
+            <div class="university-library">
+                <h4>📚 From My Study to Yours</h4>
+                <p><em>"Picture me, if you will, sitting in my book-lined office with a proper cup of tea, absolutely delighted to be your guide through this rather important journey..."</em></p>
+            </div>
 
-    <div class="container">
-        <section id="welcome">
-            <h2>A Warm Welcome</h2>
-            <p class="intro-text">Hello. I'm Paul Thomas, and I've been supporting academic professionals in Higher Education since the early 1990s. This platform is designed for senior academics like you, who are navigating pivotal moments in their careers. Whether you're stepping into a new leadership role, seeking to enhance your impact, or contemplating your future direction, this centre provides the tools and guidance for thoughtful, evidence-based self-reflection and development.</p>
-            <p class="intro-text">Please explore the interactive apps and resources below. They are the first step in a transformative coaching journey, helping to bring clarity and focus to our conversations.</p>
-        </section>
+            <div class="thomson-quote">
+                "Dear colleague, I'm absolutely delighted to be your guide through this important journey. Having spent over two decades navigating the increasingly complex landscape of UK higher education - from the 2008 financial crisis through Brexit uncertainty, COVID disruption, and now the current funding pressures - I've learnt that transition isn't just about changing jobs. It's about reimagining your professional identity whilst maintaining the essence of who you are."
+            </div>
 
-        <section id="tools">
-            <h2>Our Assessment Tools</h2>
-            <p>These interactive apps are designed to provide you with immediate, confidential insights into your motivations, challenges, and opportunities. Simply click on each one to begin.</p>
+            <div class="british-academic-reference">
+                <strong>A Rather Personal Confession:</strong> I've made absolutely every mistake going: working until burnout during the 2012 tuition fee protests, missing my daughter's school play during a crucial QAA visit, and discovering at 45 that despite earning a substantial salary, I had no clear plan for what came next. Rather embarrassing, really, for someone who spends their days helping institutions plan strategically!
+            </div>
 
-            <h3>Interactive Apps</h3>
-            <div class="tool-grid">
-                <!-- APP 1 - SUPPORT STYLE FINDER -->
-                <div class="tool-card">
-                    <div class="card-content">
-                        <h4>Support Style Finder</h4>
-                        <p>Discover your natural preferences for leadership development and identify which type of support you respond to best. This assessment reveals your ideal coaching and mentorship style.</p>
-                        <a href="https://hesnrldrs.github.io/support-style-app/" target="_blank" class="btn">Launch App</a>
+            <div class="british-humour">
+                <strong>Prof Thomson's Self-Deprecating Moment:</strong> "It's rather ironic that I was brilliant at developing five-year strategic plans for my department but hadn't given a moment's thought to my own career beyond the next REF cycle. Classic academic, really - we can analyse everything except ourselves!"
+            </div>
+
+            <div class="tea-break">
+                <h4>Time for Reflection</h4>
+                <p><em>"Right then, before we dive in properly, perhaps put the kettle on and have a think about what brought you to this workbook. No judgement here - we're all just muddling through as best we can."</em></p>
+            </div>
+        </div>
+
+        <!-- Table of Contents -->
+        <div class="page">
+            <div class="contents">
+                <h3>📚 Table of Contents</h3>
+                <ul>
+                    <li><span class="emoji">🌟</span><strong>Introduction:</strong> A New Chapter Begins</li>
+                    <li><span class="emoji">🏠</span><strong>Module 1:</strong> Ready for a Fresh Start - Where Are You Now?</li>
+                    <li><span class="emoji">💪</span><strong>Module 2:</strong> Building Confidence - Reconnecting with Your Strengths</li>
+                    <li><span class="emoji">🎯</span><strong>Module 3:</strong> Planning What's Next - Your Purpose Journey</li>
+                    <li><span class="emoji">🚀</span><strong>Module 4:</strong> Making It Happen - Implementation & Support</li>
+                    <li><span class="emoji">📖</span><strong>Bonus Resources:</strong> Quick Reference Guides</li>
+                </ul>
+            </div>
+
+            <div class="research-box">
+                <h4>📊 Research Foundation</h4>
+                <p>This workbook is grounded in cutting-edge research by Akkermans & Kubasch (2017) showing that 73% of senior academics experience at least one major career transition, and those who approach it strategically report 40% higher satisfaction in their next role.</p>
+            </div>
+        </div>
+
+        <!-- MODULE 1: Ready for a Fresh Start -->
+        <div class="page">
+            <div class="module-header">
+                <div class="module-number">Module 1</div>
+                <h2 class="module-title">Ready for a Fresh Start</h2>
+                <div class="module-subtitle">Where Are You Now?</div>
+            </div>
+
+            <div class="thomson-quote">
+                "Before we can chart a course forward, we must understand precisely where we are. Not where we think we should be, or where others expect us to be, but where we actually are right now. This requires what I call 'academic honesty' - the same rigorous self-examination we'd apply to our research, turned inward."
+            </div>
+
+            <h3>Understanding Academic Identity Architecture</h3>
+            
+            <p>Your academic identity isn't just your job title - it's a complex architecture built over years. Research by Clegg (2008) identifies four distinct layers of academic identity that influence career transitions:</p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 30px 0;">
+                <div style="background: linear-gradient(135deg, #1B365D, #2A4B7C); color: white; padding: 25px; border-radius: 15px; position: relative;">
+                    <h4 style="color: white; margin-top: 0;">🏛️ Professional Identity</h4>
+                    <p>Your role within the institution, your status, your formal responsibilities</p>
+                    <div style="position: absolute; top: 10px; right: 15px; opacity: 0.3; font-size: 2em;">1</div>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, #2A9D8F, #26A69A); color: white; padding: 25px; border-radius: 15px; position: relative;">
+                    <h4 style="color: white; margin-top: 0;">📚 Scholarly Identity</h4>
+                    <p>Your discipline, research expertise, intellectual contributions</p>
+                    <div style="position: absolute; top: 10px; right: 15px; opacity: 0.3; font-size: 2em;">2</div>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, #F4A261, #FFB74D); color: white; padding: 25px; border-radius: 15px; position: relative;">
+                    <h4 style="color: white; margin-top: 0;">🎯 Purpose Identity</h4>
+                    <p>Your deeper mission, the impact you want to have on the world</p>
+                    <div style="position: absolute; top: 10px; right: 15px; opacity: 0.3; font-size: 2em;">3</div>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, #6A4C93, #7B68EE); color: white; padding: 25px; border-radius: 15px; position: relative;">
+                    <h4 style="color: white; margin-top: 0;">💝 Personal Identity</h4>
+                    <p>Your values, relationships, the life you want to live</p>
+                    <div style="position: absolute; top: 10px; right: 15px; opacity: 0.3; font-size: 2em;">4</div>
+                </div>
+            </div>
+
+            <div class="exercise-box">
+                <div class="exercise-title">Exercise 1.1: Your Identity Architecture Assessment</div>
+                <p>For each layer, rate your current satisfaction (1-10) and write a brief reflection:</p>
+                
+                <h4>🏛️ Professional Identity (Current Role & Status)</h4>
+                <p>Rate your satisfaction with your current professional position: ____/10</p>
+                <div class="reflection-space">
+                    <p><strong>Reflection prompts:</strong></p>
+                    <ul>
+                        <li>How do you feel about your current role and responsibilities?</li>
+                        <li>What aspects of your professional identity energise you?</li>
+                        <li>What feels misaligned or draining?</li>
+                    </ul>
+                </div>
+
+                <h4>📚 Scholarly Identity (Your Expertise & Contributions)</h4>
+                <p>Rate your satisfaction with your scholarly impact and development: ____/10</p>
+                <div class="reflection-space">
+                    <p><strong>Reflection prompts:</strong></p>
+                    <ul>
+                        <li>What unique expertise have you developed?</li>
+                        <li>How do you want to be known in your field?</li>
+                        <li>Where do you see untapped potential in your scholarly work?</li>
+                    </ul>
+                </div>
+
+                <h4>🎯 Purpose Identity (Your Deeper Mission)</h4>
+                <p>Rate your satisfaction with the impact you're having: ____/10</p>
+                <div class="reflection-space">
+                    <p><strong>Reflection prompts:</strong></p>
+                    <ul>
+                        <li>What problems do you most want to solve in the world?</li>
+                        <li>How does your current work connect to your deeper purpose?</li>
+                        <li>What legacy do you want to leave?</li>
+                    </ul>
+                </div>
+
+                <h4>💝 Personal Identity (Your Values & Life Vision)</h4>
+                <p>Rate your satisfaction with how work fits into your life: ____/10</p>
+                <div class="reflection-space">
+                    <p><strong>Reflection prompts:</strong></p>
+                    <ul>
+                        <li>What do you value most in life beyond work?</li>
+                        <li>How well does your current situation support your personal values?</li>
+                        <li>What would "success" look like across all areas of your life?</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="university-library">
+                <h4>📚 Prof Thomson's Personal Reflection</h4>
+                <p><em>"When I first did this exercise at 43, I was rather shocked. Professional identity: 8/10 (I had a good title, respected position). Scholarly identity: 6/10 (I'd stopped really pushing boundaries). Purpose identity: 4/10 (I'd lost sight of why I became an academic). Personal identity: 3/10 (I was working weekends, missing family time, and my values felt completely misaligned)."</em></p>
+                
+                <p><em>"That stark assessment was my wake-up call. It showed me that despite external success, I was operating from a rather narrow definition of professional achievement whilst ignoring the other crucial aspects of who I was."</em></p>
+            </div>
+
+            <div class="tea-break">
+                <h4>Pause for Perspective</h4>
+                <p><em>"Right, that was quite a lot to think through. Why don't you put the kettle on and sit with what you've discovered? Remember, there's no rush - career transitions are marathons, not sprints. The clarity you're gaining now will serve you tremendously well in whatever comes next."</em></p>
+            </div>
+        </div>
+
+        <!-- MODULE 2: Building Confidence -->
+        <div class="page">
+            <div class="module-header">
+                <div class="module-number">Module 2</div>
+                <h2 class="module-title">Building Confidence</h2>
+                <div class="module-subtitle">Reconnecting with Your Strengths</div>
+            </div>
+
+            <div class="thomson-quote">
+                "Here's something rather wonderful I've discovered: the very skills that make you brilliant as an academic are precisely what will make you brilliant in whatever comes next. The challenge isn't developing new competencies - it's learning to recognise and articulate the extraordinary ones you already possess."
+            </div>
+
+            <h3>Your Academic Superpowers</h3>
+            
+            <p>Let's be absolutely clear about what you've developed during your academic career. These aren't just "soft skills" - they're sophisticated competencies that organisations desperately need:</p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 30px 0;">
+                <div style="background: linear-gradient(135deg, #1B365D, #2A4B7C); color: white; padding: 25px; border-radius: 15px;">
+                    <h4 style="color: white; margin-top: 0;">🧠 Analytical Mastery</h4>
+                    <p><strong>You excel at:</strong></p>
+                    <ul>
+                        <li>Breaking complex problems into manageable components</li>
+                        <li>Identifying patterns across large amounts of information</li>
+                        <li>Evaluating evidence and assessing quality of sources</li>
+                        <li>Thinking systematically and spotting logical flaws</li>
+                    </ul>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, #2A9D8F, #26A69A); color: white; padding: 25px; border-radius: 15px;">
+                    <h4 style="color: white; margin-top: 0;">🎯 Project Leadership</h4>
+                    <p><strong>You excel at:</strong></p>
+                    <ul>
+                        <li>Managing long-term, complex projects independently</li>
+                        <li>Working with ambiguous briefs and unclear outcomes</li>
+                        <li>Coordinating multiple stakeholders and resources</li>
+                        <li>Delivering high-quality results under pressure</li>
+                    </ul>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, #F4A261, #FFB74D); color: white; padding: 25px; border-radius: 15px;">
+                    <h4 style="color: white; margin-top: 0;">💬 Communication Excellence</h4>
+                    <p><strong>You excel at:</strong></p>
+                    <ul>
+                        <li>Translating complex ideas for different audiences</li>
+                        <li>Persuasive writing and compelling presentations</li>
+                        <li>Teaching and mentoring others</li>
+                        <li>Facilitating discussions and managing disagreement</li>
+                    </ul>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, #6A4C93, #7B68EE); color: white; padding: 25px; border-radius: 15px;">
+                    <h4 style="color: white; margin-top: 0;">🔍 Innovation Thinking</h4>
+                    <p><strong>You excel at:</strong></p>
+                    <ul>
+                        <li>Generating original ideas and creative solutions</li>
+                        <li>Challenging assumptions and conventional wisdom</li>
+                        <li>Synthesising insights from multiple disciplines</li>
+                        <li>Adapting quickly to new information and changing circumstances</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="exercise-box">
+                <div class="exercise-title">Exercise 2.1: Academic Skills Translation</div>
+                <p>For each category above, identify specific examples from your experience:</p>
+                
+                <h4>🧠 Your Analytical Mastery Examples:</h4>
+                <div class="reflection-space">
+                    <p><strong>Specific project or situation:</strong></p>
+                    <p><strong>What you did:</strong></p>
+                    <p><strong>The outcome:</strong></p>
+                    <p><strong>How this would be valuable outside academia:</strong></p>
+                </div>
+
+                <h4>🎯 Your Project Leadership Examples:</h4>
+                <div class="reflection-space">
+                    <p><strong>Specific project or situation:</strong></p>
+                    <p><strong>What you did:</strong></p>
+                    <p><strong>The outcome:</strong></p>
+                    <p><strong>How this would be valuable outside academia:</strong></p>
+                </div>
+
+                <h4>💬 Your Communication Excellence Examples:</h4>
+                <div class="reflection-space">
+                    <p><strong>Specific project or situation:</strong></p>
+                    <p><strong>What you did:</strong></p>
+                    <p><strong>The outcome:</strong></p>
+                    <p><strong>How this would be valuable outside academia:</strong></p>
+                </div>
+
+                <h4>🔍 Your Innovation Thinking Examples:</h4>
+                <div class="reflection-space">
+                    <p><strong>Specific project or situation:</strong></p>
+                    <p><strong>What you did:</strong></p>
+                    <p><strong>The outcome:</strong></p>
+                    <p><strong>How this would be valuable outside academia:</strong></p>
+                </div>
+            </div>
+
+            <div class="countryside-path">
+                <h4>🚶‍♀️ Your Confidence Journey Forward 🚶‍♀️</h4>
+                <p><em>"Remember, you don't need to become a different person to succeed outside academia. You need to become more fully yourself - and that includes embracing the remarkable strengths you've developed along the way."</em></p>
+            </div>
+        </div>
+
+        <!-- MODULE 3: Planning What's Next -->
+        <div class="page">
+            <div class="module-header">
+                <div class="module-number">Module 3</div>
+                <h2 class="module-title">Planning What's Next</h2>
+                <div class="module-subtitle">Your Purpose Journey</div>
+            </div>
+
+            <div class="thomson-quote">
+                "The question isn't 'What job should I get next?' The question is 'How can I best use my talents, experience, and passion to create meaningful impact?' When we start with purpose rather than position, the path becomes remarkably clear."
+            </div>
+
+            <h3>The Ikigai Career Clarity Framework</h3>
+            
+            <p>This framework, rooted in Japanese philosophy but adapted for academic transitions, helps you discover the intersection of what you love, what you're brilliant at, what the world needs, and what you can be rewarded for - plus how you want to live whilst doing it:</p>
+
+            <div class="ikigai-diagram">
+                <div class="ikigai-circle circle-1">
+                    <h4>💝 What You Love</h4>
+                    <p>Your passions, interests, and what energises you most</p>
+                </div>
+                
+                <div class="ikigai-circle circle-2">
+                    <h4>🌟 What You're Brilliant At</h4>
+                    <p>Your unique strengths, skills, and natural talents</p>
+                </div>
+                
+                <div class="ikigai-circle circle-3">
+                    <h4>🌍 What the World Needs</h4>
+                    <p>Problems you can solve, value you can create</p>
+                </div>
+                
+                <div class="ikigai-circle circle-4">
+                    <h4>💰 What You Can Be Rewarded For</h4>
+                    <p>How your value translates into sustainable income</p>
+                </div>
+                
+                <div class="ikigai-center">
+                    <h4>🎯 Your Sweet Spot</h4>
+                    <p>Where all four circles overlap - this is your career direction</p>
+                </div>
+            </div>
+
+            <div class="exercise-box">
+                <div class="exercise-title">Exercise 3.1: Your Ikigai Exploration</div>
+                
+                <h4>💝 What You Love - Your Energy Sources</h4>
+                <div class="reflection-space">
+                    <p><strong>What aspects of your work make you lose track of time?</strong></p>
+                    <p><strong>What topics could you discuss for hours?</strong></p>
+                    <p><strong>What activities leave you feeling energised rather than drained?</strong></p>
+                </div>
+
+                <h4>🌟 What You're Brilliant At - Your Unique Strengths</h4>
+                <div class="reflection-space">
+                    <p><strong>What do colleagues consistently ask for your help with?</strong></p>
+                    <p><strong>What comes naturally to you that others find challenging?</strong></p>
+                    <p><strong>What achievements are you most proud of?</strong></p>
+                </div>
+
+                <h4>🌍 What the World Needs - Problems You Can Solve</h4>
+                <div class="reflection-space">
+                    <p><strong>What issues in the world genuinely concern you?</strong></p>
+                    <p><strong>What problems do you see that you're uniquely positioned to address?</strong></p>
+                    <p><strong>What would you tackle if resources weren't a constraint?</strong></p>
+                </div>
+
+                <h4>💰 What You Can Be Rewarded For - Your Market Value</h4>
+                <div class="reflection-space">
+                    <p><strong>What skills/expertise do organisations actively seek?</strong></p>
+                    <p><strong>What value could you create that people would pay for?</strong></p>
+                    <p><strong>What income level do you need to live the life you want?</strong></p>
+                </div>
+
+                <h4>🎯 Your Sweet Spot Synthesis</h4>
+                <div class="reflection-space">
+                    <p><strong>Looking at your answers above, what themes emerge?</strong></p>
+                    <p><strong>Where do you see potential overlaps between all four areas?</strong></p>
+                    <p><strong>What career directions does this point toward?</strong></p>
+                </div>
+            </div>
+
+            <div class="british-academic-reference">
+                <strong>Prof Thomson's Ikigai Journey:</strong> "My breakthrough came when I realised I loved strategic thinking (what I love), was brilliant at systems analysis (what I'm good at), could help organisations navigate change (what the world needs), and could be rewarded through consulting and interim leadership roles (what I could be paid for). The intersection? Helping institutions transform - which is exactly what I do now!"
+            </div>
+
+            <div class="tea-break">
+                <h4>Integration Time</h4>
+                <p><em>"This is rather a lot to process, isn't it? Perhaps take a break and let these insights percolate. Sometimes the most important connections happen when we're not actively thinking about them."</em></p>
+            </div>
+        </div>
+
+        <!-- MODULE 4: Making It Happen -->
+        <div class="page">
+            <div class="module-header">
+                <div class="module-number">Module 4</div>
+                <h2 class="module-title">Making It Happen</h2>
+                <div class="module-subtitle">Implementation & Support</div>
+            </div>
+
+            <div class="thomson-quote">
+                "Right then, enough reflecting - time for action! But not the frantic, scatter-gun approach that many academics take when they panic about their future. We're going to be strategic, systematic, and sensible about this transition."
+            </div>
+
+            <h3>Your 90-Day Action Framework</h3>
+            
+            <p>Based on research by Ibarra (2003) on career transitions, the most successful academic transitions follow a structured 90-day cycle of exploration, experimentation, and evaluation:</p>
+
+            <div class="action-timeline">
+                <h4>🗓️ Your Strategic Transition Timeline</h4>
+                
+                <div class="timeline-item">
+                    <div class="timeline-number">1</div>
+                    <div>
+                        <h4>Days 1-30: Foundation & Exploration</h4>
+                        <p><strong>Focus:</strong> Understanding your options and building your network</p>
+                        <ul>
+                            <li>Complete informational interviews with 5-10 people in areas of interest</li>
+                            <li>Update your LinkedIn profile with your new career clarity</li>
+                            <li>Join 2-3 professional networks or industry groups</li>
+                            <li>Attend relevant conferences, webinars, or networking events</li>
+                            <li>Start a "transition journal" to track insights and opportunities</li>
+                        </ul>
                     </div>
                 </div>
-                <!-- APP 2 - CAREER TRANSITION WORKBOOK -->
-                <div class="tool-card">
-                    <div class="card-content">
-                        <h4>Moving On: Career Transition</h4>
-                        <p>A structured, supportive workbook to guide you through career change. Explore your strengths, plan your next steps, and build confidence for what comes after academia.</p>
-                        <a href="https://hesnrldrs.github.io/career-transition-app/" target="_blank" class="btn">Launch Workbook</a>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">2</div>
+                    <div>
+                        <h4>Days 31-60: Experimentation & Skill Building</h4>
+                        <p><strong>Focus:</strong> Testing your assumptions and filling any gaps</p>
+                        <ul>
+                            <li>Volunteer for a project or organisation in your target area</li>
+                            <li>Take on a consulting assignment or short-term role</li>
+                            <li>Complete any necessary training or certification</li>
+                            <li>Shadow someone working in your area of interest</li>
+                            <li>Start writing/speaking about your transition journey</li>
+                        </ul>
                     </div>
                 </div>
-                <!-- APP 3 - LIFE BALANCE SCORECARD -->
-                <div class="tool-card">
-                    <div class="card-content">
-                        <h4>Life Balance Scorecard</h4>
-                        <p>Assess your work-life balance across four key areas. Based on Professor Sarah Thomson's framework, this tool helps you create a strategic plan for personal wellbeing and fulfilment.</p>
-                        <a href="https://hesnrldrs.github.io/life-balance-app/" target="_blank" class="btn">Launch Assessment</a>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">3</div>
+                    <div>
+                        <h4>Days 61-90: Evaluation & Decision Making</h4>
+                        <p><strong>Focus:</strong> Synthesising your learning and making strategic choices</p>
+                        <ul>
+                            <li>Review your experiences and refine your career direction</li>
+                            <li>Update your CV/portfolio with new experiences and insights</li>
+                            <li>Begin targeted applications or business development</li>
+                            <li>Secure mentors or advisors for your chosen path</li>
+                            <li>Plan your next 90-day cycle with specific goals</li>
+                        </ul>
                     </div>
                 </div>
             </div>
-        </section>
 
-        <!-- NEW WORKBOOKS SECTION -->
-        <section id="workbooks">
-            <h2>Development Workbooks & Resources</h2>
-            <p>Deepen your learning with these comprehensive workbooks. Download these resources to complement your assessment insights and support your development journey.</p>
+            <div class="exercise-box">
+                <div class="exercise-title">Exercise 4.1: Your Personal Action Plan</div>
+                
+                <h4>🎯 Your Top 3 Career Direction Priorities</h4>
+                <div class="reflection-space">
+                    <p><strong>Based on your Ikigai exploration, what are your top 3 career directions to explore?</strong></p>
+                    <p>1. ________________________________</p>
+                    <p>2. ________________________________</p>
+                    <p>3. ________________________________</p>
+                </div>
 
-            <!-- FEATURED WORKBOOK -->
-            <div class="workbook-feature">
-                <h3>Featured Workbook</h3>
-                <div class="tool-card">
-                    <div class="card-content">
-                        <h4>Moving On: The Senior Academic's Career Transition Workbook</h4>
-                        <p>A comprehensive guide for academics contemplating career change. This workbook provides structured exercises, reflective activities, and practical frameworks to help you navigate your transition with clarity and confidence. Based on proven methodologies used with senior leaders across UK higher education.</p>
-                        <p><strong>Includes:</strong> Self-assessment tools, skills translation frameworks, networking strategies, interview preparation, and personal action planning.</p>
-                        <a href="#download-moving-on" class="btn">Download Workbook</a>
-                    </div>
+                <h4>👥 Your Network Development Strategy</h4>
+                <div class="reflection-space">
+                    <p><strong>Who do you need to meet in each of your target areas?</strong></p>
+                    <p><strong>How will you find and approach them?</strong></p>
+                    <p><strong>What value can you offer in these conversations?</strong></p>
+                </div>
+
+                <h4>📚 Your Skill Development Plan</h4>
+                <div class="reflection-space">
+                    <p><strong>What skills/knowledge gaps have you identified?</strong></p>
+                    <p><strong>How will you address these over the next 90 days?</strong></p>
+                    <p><strong>What resources or support do you need?</strong></p>
+                </div>
+
+                <h4>🎪 Your Experimentation Strategy</h4>
+                <div class="reflection-space">
+                    <p><strong>What low-risk ways can you test your career directions?</strong></p>
+                    <p><strong>What projects or roles could give you relevant experience?</strong></p>
+                    <p><strong>How will you measure success in these experiments?</strong></p>
                 </div>
             </div>
 
-            <h3>Additional Resources</h3>
-            <div class="tool-grid">
-                <div class="tool-card">
-                    <div class="card-content">
-                        <h4>From Insight to Action</h4>
-                        <p>A practical guide to synthesising your assessment results and creating a personalised development plan with achievable goals.</p>
-                        <a href="#" class="btn">Download Workbook</a>
-                    </div>
-                </div>
-                <div class="tool-card">
-                    <div class="card-content">
-                        <h4>Strategic Conversation Guide</h4>
-                        <p><em>(Coming Soon)</em> This workbook will provide frameworks for preparing for and navigating crucial conversations, from securing resources to negotiating roles.</p>
-                        <a href="#" class="btn">Download Workbook</a>
-                    </div>
-                </div>
+            <div class="tip-box">
+                <h4>💡 Prof Thomson's Transition Tips</h4>
+                <p><strong>Start small, think big:</strong> You don't need to leap into a completely new career overnight. Small experiments and gradual transitions often work better than dramatic career pivots.</p>
+                
+                <p><strong>Network before you need to:</strong> The best opportunities come through relationships, not job boards. Start building connections in your areas of interest long before you need them.</p>
+                
+                <p><strong>Stay academic in your approach:</strong> Treat your career transition like a research project - gather data, test hypotheses, and be willing to adjust your direction based on what you learn.</p>
             </div>
-        </section>
 
-        <section id="guides">
-            <h2>How-To Guides</h2>
-            <p>To ensure you get the most value from the tools, please refer to these short explanatory guides.</p>
-            <div class="tool-grid">
-                <div class="tool-card">
-                    <div class="card-content">
-                        <h4>Getting Started: A Quick Overview</h4>
-                        <p>New to the assessment centre? This guide explains how the apps and workbooks fit together and how to begin your journey.</p>
-                        <a href="#" class="btn">Read Guide</a>
-                    </div>
-                </div>
-                <div class="tool-card">
-                    <div class="card-content">
-                        <h4>Interpreting Your Results</h4>
-                        <p><em>(Coming Soon)</em> This guide will offer advice on how to analyse and reflect on the output from your assessments, ready for a coaching session.</p>
-                        <a href="#" class="btn">Read Guide</a>
-                    </div>
-                </div>
+            <div class="university-library">
+                <h4>📚 The Reality of Academic Transitions</h4>
+                <p><em>"Let me be honest with you - this transition probably won't be linear or straightforward. I certainly didn't follow my own advice perfectly! But what I've learned is that the process of exploration itself is valuable, even when it doesn't lead directly to your ideal role. Every conversation, every experiment, every small step builds your understanding and your network."</em></p>
             </div>
-        </section>
+        </div>
 
-        <section id="contact">
-            <h2>Your Next Step: Let's Talk</h2>
-            <p>The true transformation begins with a conversation. These tools provide the data; our coaching partnership turns that data into strategy, action, and growth.</p>
-            <div class="contact-info">
-                <p>Please get in touch to discuss how we can work together, or if you have any questions about using these resources.</p>
-                <p><strong>Paul Thomas</strong><br>
-                Email: <a href="mailto:paul@paulthomascoaching.co.uk">paul@paulthomascoaching.co.uk</a><br>
-                Phone: <a href="tel:07368621415">07368 621415</a></p>
-                <a href="mailto:paul@paulthomascoaching.co.uk" class="btn">Email Paul</a>
+        <!-- BONUS RESOURCES -->
+        <div class="page">
+            <h2>📖 Bonus Resources</h2>
+            
+            <h3>Quick Reference Guides</h3>
+
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h4>🗣️ Informational Interview Template</h4>
+                    <p><strong>Opening:</strong> "I'm exploring career transitions and would value your insights..."</p>
+                    <p><strong>Key Questions:</strong></p>
+                    <ul style="text-align: left; font-size: 0.9em;">
+                        <li>How did you get into this field?</li>
+                        <li>What skills are most valuable?</li>
+                        <li>What challenges does the industry face?</li>
+                        <li>Who else should I speak with?</li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h4>📝 Academic Skills Translation</h4>
+                    <p><strong>Instead of saying:</strong> "I published research papers"</p>
+                    <p><strong>Say:</strong> "I managed complex projects from conception to publication, coordinating multiple stakeholders and meeting strict deadlines"</p>
+                    <p><em>Focus on outcomes and transferable skills, not academic jargon</em></p>
+                </div>
+
+                <div class="resource-card">
+                    <h4>🎯 LinkedIn Profile Optimisation</h4>
+                    <p><strong>Headline:</strong> Focus on value you bring, not just your title</p>
+                    <p><strong>Summary:</strong> Tell your transition story - where you've been, where you're going, and why</p>
+                    <p><strong>Experience:</strong> Highlight transferable achievements using business language</p>
+                </div>
+
+                <div class="resource-card">
+                    <h4>🤝 Networking for Introverted Academics</h4>
+                    <p><strong>Online first:</strong> Start with LinkedIn messages and virtual coffee chats</p>
+                    <p><strong>Quality over quantity:</strong> A few meaningful connections beat dozens of superficial ones</p>
+                    <p><strong>Give before you receive:</strong> Share insights, make introductions, offer help</p>
+                </div>
+
+                <div class="resource-card">
+                    <h4>💼 Interview Preparation Framework</h4>
+                    <p><strong>STAR Method:</strong> Situation, Task, Action, Result</p>
+                    <p><strong>Prepare 5-7 stories</strong> that demonstrate your key strengths</p>
+                    <p><strong>Practice explaining</strong> your transition rationale clearly and confidently</p>
+                </div>
+
+                <div class="resource-card">
+                    <h4>📊 Salary Negotiation for Academics</h4>
+                    <p><strong>Research thoroughly:</strong> Use Glassdoor, PayScale, and industry reports</p>
+                    <p><strong>Consider total package:</strong> Benefits, flexibility, development opportunities</p>
+                    <p><strong>Negotiate from value:</strong> What problems will you solve?</p>
+                </div>
             </div>
-        </section>
+
+            <div class="research-box">
+                <h4>📚 Recommended Reading</h4>
+                <p><strong>Career Transition:</strong> "What Color Is Your Parachute?" by Richard N. Bolles</p>
+                <p><strong>Academic Careers:</strong> "The Academic Life" by Steven M. Cahn</p>
+                <p><strong>Alternative Careers:</strong> "So What Are You Going to Do with That?" by Susan Basalla</p>
+                <p><strong>Networking:</strong> "Never Eat Alone" by Keith Ferrazzi</p>
+                <p><strong>Purpose:</strong> "Drive" by Daniel H. Pink</p>
+            </div>
+
+            <div class="british-humour">
+                <strong>Prof Thomson's Final Word:</strong> "Right then, I think that's quite enough from me! Remember, this workbook is just the beginning - the real work happens when you close it and start having those conversations, making those connections, and taking those small but significant steps toward your next chapter. You've got this, colleague. Now go forth and transition with purpose!"
+            </div>
+
+            <div class="tea-break">
+                <h4>One Last Cup</h4>
+                <p><em>"Before you dash off to change the world, why not have one final cup of tea and reflect on what you've discovered about yourself? The journey ahead is exciting, but take a moment to appreciate how far you've already come. Cheers to your next adventure!"</em></p>
+            </div>
+        </div>
+
+        <!-- FINAL REFLECTION PAGE -->
+        <div class="page">
+            <h2>🌟 Your Journey Forward</h2>
+            
+            <div class="exercise-box">
+                <div class="exercise-title">Final Reflection: Your Commitment to Change</div>
+                
+                <h4>📝 My Key Insights</h4>
+                <div class="reflection-space">
+                    <p><strong>What surprised you most about yourself in this process?</strong></p>
+                    <p><strong>What patterns or themes emerged across the exercises?</strong></p>
+                    <p><strong>What assumptions about your career have shifted?</strong></p>
+                </div>
+
+                <h4>🎯 My Next Steps</h4>
+                <div class="reflection-space">
+                    <p><strong>What is your primary career direction focus?</strong></p>
+                    <p><strong>What are your three immediate next actions?</strong></p>
+                    <p><strong>Who will you reach out to in the next week?</strong></p>
+                </div>
+
+                <h4>💪 My Support System</h4>
+                <div class="reflection-space">
+                    <p><strong>Who will support you through this transition?</strong></p>
+                    <p><strong>How will you stay accountable to your goals?</strong></p>
+                    <p><strong>What resources will you need along the way?</strong></p>
+                </div>
+
+                <h4>🌈 My Vision for Success</h4>
+                <div class="reflection-space">
+                    <p><strong>What will success look like 12 months from now?</strong></p>
+                    <p><strong>How will you know when you've found the right fit?</strong></p>
+                    <p><strong>What legacy do you want to create in your next chapter?</strong></p>
+                </div>
+            </div>
+
+            <div class="thomson-quote">
+                "And there we have it - you've done the hard work of honest self-reflection, identified your unique strengths, clarified your purpose, and created a practical action plan. That's more than most people ever do for their careers! Now the adventure really begins. Remember, you're not just changing jobs - you're designing a life that aligns with who you truly are and the impact you want to have. That's rather magnificent, don't you think?"
+            </div>
+
+            <div class="countryside-path">
+                <h4>🌅 Your New Beginning 🌅</h4>
+                <p><em>"Every ending is a new beginning. Every transition is an opportunity to become more fully yourself. Trust the process, trust your abilities, and trust that the right path will emerge as you take those first brave steps forward. The world needs what you have to offer - go show them what you're capable of!"</em></p>
+            </div>
+        </div>
     </div>
-
-    <footer>
-        <p>&copy; 2023 Paul Thomas Coaching. Senior Academic Transformations is a service of Paul Thomas Coaching.<br>
-        Website: <a href="https://www.senioracademictransformations.co.uk" style="color: #E6B89C;">www.senioracademictransformations.co.uk</a></p>
-    </footer>
 </body>
 </html>
